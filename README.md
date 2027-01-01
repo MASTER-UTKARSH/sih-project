@@ -107,7 +107,7 @@ DB_USER=postgres
 DB_PASS=your_password
 
 # Google AI API
-GOOGLE_AI_API_KEY=AIzaSyAwqpc46sKzvTaKAd49t03G6vrTkwX_uFw
+GOOGLE_AI_API_KEY=your_google_ai_api_key
 
 # Security
 JWT_SECRET=your-super-secret-jwt-key
